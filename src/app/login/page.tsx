@@ -36,7 +36,7 @@ function LoginForm() {
         throw new Error(data.error || 'Authentication failed')
       }
 
-      router.push(redirectTo)
+      window.location.href = redirectTo
     } catch (err: any) {
       setError(err.message || 'Login error occurred')
     } finally {
@@ -134,8 +134,16 @@ export default function LoginPage() {
           <LoginForm />
         </React.Suspense>
 
-        <div className="text-center text-xs text-slate-500">
-          <p>Protected Academic Portal • Vellore Institute of Technology • SCOPE</p>
+        <div className="text-center text-xs space-y-2 text-slate-500">
+          <p>
+            Are you a student submitting progression details?{' '}
+            <a href="/student-form" className="text-blue-600 dark:text-blue-400 font-semibold underline hover:text-blue-700">
+              Go to Student Form
+            </a>
+          </p>
+          <p className="text-[11px] text-slate-400">
+            Protected Academic Portal • Vellore Institute of Technology • SCOPE
+          </p>
         </div>
       </div>
     </div>

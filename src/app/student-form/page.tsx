@@ -315,11 +315,19 @@ function StudentFormContent() {
                 </div>
               </div>
 
-              <div className="text-xs text-slate-500 bg-slate-100 dark:bg-slate-900 p-3 rounded-md space-y-1">
-                <p className="font-semibold text-slate-700 dark:text-slate-300">Why do I need a token?</p>
-                <p>
-                  To protect your personal data privacy under institutional policy, student progression forms are secured using private individual tokens. You cannot view or modify any other student’s data.
-                </p>
+              <div className="text-xs text-slate-500 bg-slate-100 dark:bg-slate-900 p-3 rounded-md space-y-2">
+                <div>
+                  <p className="font-semibold text-slate-700 dark:text-slate-300">How to access this form:</p>
+                  <p>
+                    Enter your university <strong>Register Number (e.g. 21MIS1137)</strong> or the access token received in your notification.
+                  </p>
+                </div>
+                <div className="pt-1 border-t border-slate-200 dark:border-slate-800 text-[11px]">
+                  <span>Are you faculty or NIRF staff with an admin password? </span>
+                  <a href="/login" className="text-blue-600 dark:text-blue-400 font-semibold underline hover:text-blue-700">
+                    Go to Admin Login (/login)
+                  </a>
+                </div>
               </div>
             </CardContent>
           </Card>
